@@ -52,6 +52,11 @@ jobs:
           python tests/check_replay_broker.py
           python tests/check_event_comparison.py
 
+      - name: Test verified publication and delivery integration
+        run: |
+          python tests/check_verified_delivery.py
+          python tests/check_delivery_comparison.py
+
       - name: Run correctness checks and full pilot
         run: python src/run_full_pilot.py
 
