@@ -1,0 +1,31 @@
+{
+  "workload_id": "public-ecoli-SRR2584863-v1",
+  "role": "public microbial pilot workload",
+  "retrieved_at_utc": "2026-11-29T01:52:16.088800+00:00",
+  "metadata_source": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=SRR2584863&result=read_run&fields=run_accession%2Cstudy_accession%2Cscientific_name%2Clibrary_layout%2Cfastq_ftp%2Cfastq_md5%2Cfastq_bytes&format=json",
+  "ena_metadata": {
+    "run_accession": "SRR2584863",
+    "study_accession": "PRJNA295606",
+    "scientific_name": "Escherichia coli B str. REL606",
+    "library_layout": "PAIRED",
+    "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR258/003/SRR2584863/SRR2584863_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR258/003/SRR2584863/SRR2584863_2.fastq.gz",
+    "fastq_md5": "4a1529a4165970302d6d8cb50b6e7a43;33492a66dcc95c3f8fc847b41d2c8ceb",
+    "fastq_bytes": "183292913;191090316"
+  },
+  "files": [
+    {
+      "mate": 1,
+      "filename": "SRR2584863_1.fastq.gz",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR258/003/SRR2584863/SRR2584863_1.fastq.gz",
+      "size_bytes": 183292913,
+      "ena_md5": "4a1529a4165970302d6d8cb50b6e7a43"
+    },
+    {
+      "mate": 2,
+      "filename": "SRR2584863_2.fastq.gz",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR258/003/SRR2584863/SRR2584863_2.fastq.gz",
+      "size_bytes": 191090316,
+      "ena_md5": "33492a66dcc95c3f8fc847b41d2c8ceb"
+    }
+  ]
+}
