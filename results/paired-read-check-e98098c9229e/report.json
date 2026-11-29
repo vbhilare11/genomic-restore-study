@@ -1,0 +1,17 @@
+{
+  "started_at": "2026-11-29T02:31:26.067196+00:00",
+  "status": "passed",
+  "scope": "Four-line DNA FASTQ readability and pairing; not biological validity.",
+  "git_commit": "10303c5305de95e6b063881e18193284385e3f3b",
+  "read_pairs": 1553259,
+  "reads_per_mate": [
+    1553259,
+    1553259
+  ],
+  "bases_per_mate": [
+    232988850,
+    232988850
+  ],
+  "dataset_id": "public-ecoli-SRR2584863-v1",
+  "finished_at": "2026-11-29T02:31:59.721718+00:00"
+}
