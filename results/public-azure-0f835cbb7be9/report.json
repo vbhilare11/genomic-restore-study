@@ -1,0 +1,91 @@
+{
+  "started_at": "2026-11-29T20:35:02.158895+00:00",
+  "status": "passed",
+  "experiment": "public-hot-round-trip",
+  "scope": "Connectivity, shared verified delivery and read consumption; not archive or cost comparison.",
+  "git_commit": "27050d775f475691f801076a22210497e593d570",
+  "git_status": "?? results/archive-status-059eca412904/\n?? results/archive-status-511409004efb/\n?? results/archive-status-de54c369f49d/\n?? results/balanced-877ua2cw/\n?? results/balanced-bujte8z_/\n?? results/balanced-ce4yfekz/\n?? results/public-azure-0f835cbb7be9/\n?? results/public-azure-97242f9c79fa/\n",
+  "python": "3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "azure_cli": {
+    "azure-cli": "2.71.0",
+    "azure-cli-core": "2.71.0",
+    "azure-cli-telemetry": "1.1.0",
+    "extensions": {}
+  },
+  "prefix": "public-hot/960f0932bc1c4c5fa4cd63be26fe5d1a",
+  "storage": {
+    "blob_endpoint": "https://vipsrestore1419b7f1a5.blob.core.windows.net/",
+    "container_name": "restore-lab",
+    "resource_group_name": "rg-genomic-restore-study",
+    "storage_account_id": "/subscriptions/518cf38b-320b-4485-a9a2-8b3eff87cb62/resourceGroups/rg-genomic-restore-study/providers/Microsoft.Storage/storageAccounts/vipsrestore1419b7f1a5",
+    "storage_account_name": "vipsrestore1419b7f1a5"
+  },
+  "manifest_sha256": "c9891d5db34f6bf80ec5ee7628de1bc14227cb910975b92a85d2161b42a78cab",
+  "payload_bytes": 374383229,
+  "uploads": [
+    {
+      "name": "public-hot/960f0932bc1c4c5fa4cd63be26fe5d1a/SRR2584863_1.fastq.gz",
+      "started_at": "2026-11-29T20:35:19.800458+00:00",
+      "status": "succeeded",
+      "finished_at": "2026-11-29T20:36:00.053747+00:00"
+    },
+    {
+      "name": "public-hot/960f0932bc1c4c5fa4cd63be26fe5d1a/SRR2584863_2.fastq.gz",
+      "started_at": "2026-11-29T20:36:00.055518+00:00",
+      "status": "succeeded",
+      "finished_at": "2026-11-29T20:37:39.930591+00:00"
+    },
+    {
+      "name": "public-hot/960f0932bc1c4c5fa4cd63be26fe5d1a/manifest.json",
+      "started_at": "2026-11-29T20:37:39.932741+00:00",
+      "status": "succeeded",
+      "finished_at": "2026-11-29T20:37:42.766479+00:00"
+    }
+  ],
+  "downloads": [
+    {
+      "name": "public-hot/960f0932bc1c4c5fa4cd63be26fe5d1a/SRR2584863_1.fastq.gz",
+      "started_at": "2026-11-29T20:37:42.770745+00:00",
+      "status": "succeeded",
+      "finished_at": "2026-11-29T20:37:59.438342+00:00"
+    },
+    {
+      "name": "public-hot/960f0932bc1c4c5fa4cd63be26fe5d1a/SRR2584863_2.fastq.gz",
+      "started_at": "2026-11-29T20:37:59.439592+00:00",
+      "status": "succeeded",
+      "finished_at": "2026-11-29T20:38:19.566075+00:00"
+    },
+    {
+      "name": "public-hot/960f0932bc1c4c5fa4cd63be26fe5d1a/manifest.json",
+      "started_at": "2026-11-29T20:38:19.567431+00:00",
+      "status": "succeeded",
+      "finished_at": "2026-11-29T20:38:22.186974+00:00"
+    }
+  ],
+  "delivery": {
+    "status": "READY",
+    "started_at": "2026-11-29T20:37:42.770725+00:00",
+    "manifest_sha256": "c9891d5db34f6bf80ec5ee7628de1bc14227cb910975b92a85d2161b42a78cab",
+    "staging_directory": "/Users/vbhilare/Projects/genomic-restore-study/data/public-azure/0f835cbb7be9/.partial-h_p6r354",
+    "transfer_completed_at": "2026-11-29T20:38:22.188452+00:00",
+    "validation_output": "PASS: 2 files verified across 1 complete pairs.\n",
+    "verified_files": 2,
+    "verified_at": "2026-11-29T20:38:23.128971+00:00",
+    "artifact_directory": "/Users/vbhilare/Projects/genomic-restore-study/data/public-azure/0f835cbb7be9/verified-h_p6r354",
+    "finished_at": "2026-11-29T20:38:23.129824+00:00"
+  },
+  "consumer_started_at": "2026-11-29T20:38:23.131355+00:00",
+  "consumer": {
+    "read_pairs": 1553259,
+    "reads_per_mate": [
+      1553259,
+      1553259
+    ],
+    "bases_per_mate": [
+      232988850,
+      232988850
+    ]
+  },
+  "consumer_finished_at": "2026-11-29T20:38:52.787738+00:00",
+  "finished_at": "2026-11-29T20:38:52.789338+00:00"
+}

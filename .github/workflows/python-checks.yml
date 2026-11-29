@@ -71,6 +71,9 @@ jobs:
       - name: Test public workload restoration offline
         run: python tests/check_public_restoration.py
 
+      - name: Test public Azure adapter offline
+        run: python tests/check_azure_public_restore.py
+
       - name: Run correctness checks and full pilot
         run: python src/run_full_pilot.py
 
