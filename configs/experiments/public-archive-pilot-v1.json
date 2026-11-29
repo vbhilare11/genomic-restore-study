@@ -1,0 +1,30 @@
+{
+  "experiment_id": "public-archive-pilot-v1",
+  "source_report": "results/public-azure-0f835cbb7be9/report.json",
+  "storage": {
+    "blob_endpoint": "https://vipsrestore1419b7f1a5.blob.core.windows.net/",
+    "container_name": "restore-lab",
+    "resource_group_name": "rg-genomic-restore-study",
+    "storage_account_id": "/subscriptions/518cf38b-320b-4485-a9a2-8b3eff87cb62/resourceGroups/rg-genomic-restore-study/providers/Microsoft.Storage/storageAccounts/vipsrestore1419b7f1a5",
+    "storage_account_name": "vipsrestore1419b7f1a5"
+  },
+  "prefix": "public-hot/960f0932bc1c4c5fa4cd63be26fe5d1a",
+  "manifest_sha256": "c9891d5db34f6bf80ec5ee7628de1bc14227cb910975b92a85d2161b42a78cab",
+  "payload_bytes": 374383229,
+  "expected_read_pairs": 1553259,
+  "independent_trials": 1,
+  "rehydration_method": "in-place tier change",
+  "target_tier": "Hot",
+  "rehydration_priority": "Standard",
+  "manifest_tier": "Hot",
+  "poll_interval_seconds": 300,
+  "monitoring_timeout_seconds": 86400,
+  "planning_budget_usd": 10,
+  "budget_is_enforced_cap": false,
+  "cost_estimate_reviewed": false,
+  "execution_status": "planned_not_started",
+  "completion_timing": "interval between last blocked and first online observation",
+  "success": "shared verified delivery followed by paired-read consumption",
+  "timeout_policy": "retain unresolved outcome; no automatic new trial",
+  "scope": "single live feasibility trial, not a strategy comparison"
+}
