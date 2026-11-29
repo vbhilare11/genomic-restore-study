@@ -1,0 +1,75 @@
+{
+  "started_at": "2026-11-29T03:00:08.957462+00:00",
+  "status": "passed",
+  "scope": "Local delivery and downstream readability; no cloud or performance comparison.",
+  "trials": [
+    {
+      "fault": "none",
+      "manifest_sha256": "c9891d5db34f6bf80ec5ee7628de1bc14227cb910975b92a85d2161b42a78cab",
+      "delivery": {
+        "status": "READY",
+        "started_at": "2026-11-29T03:00:10.021782+00:00",
+        "manifest_sha256": "c9891d5db34f6bf80ec5ee7628de1bc14227cb910975b92a85d2161b42a78cab",
+        "staging_directory": "/Users/vbhilare/Projects/genomic-restore-study/data/public-restoration/none-r1g2b87z/.partial-nw9_q247",
+        "transfer_completed_at": "2026-11-29T03:00:10.384278+00:00",
+        "validation_output": "PASS: 2 files verified across 1 complete pairs.\n",
+        "verified_files": 2,
+        "verified_at": "2026-11-29T03:00:11.250241+00:00",
+        "artifact_directory": "/Users/vbhilare/Projects/genomic-restore-study/data/public-restoration/none-r1g2b87z/verified-nw9_q247",
+        "finished_at": "2026-11-29T03:00:11.251058+00:00"
+      },
+      "payload_bytes_written": 374383229,
+      "consumer_attempted": true,
+      "consumer": {
+        "read_pairs": 1553259,
+        "reads_per_mate": [
+          1553259,
+          1553259
+        ],
+        "bases_per_mate": [
+          232988850,
+          232988850
+        ]
+      },
+      "passed": true,
+      "artifacts_retained": false
+    },
+    {
+      "fault": "interrupted",
+      "manifest_sha256": "c9891d5db34f6bf80ec5ee7628de1bc14227cb910975b92a85d2161b42a78cab",
+      "delivery": {
+        "status": "FAILED",
+        "started_at": "2026-11-29T03:00:42.306458+00:00",
+        "manifest_sha256": "c9891d5db34f6bf80ec5ee7628de1bc14227cb910975b92a85d2161b42a78cab",
+        "staging_directory": "/Users/vbhilare/Projects/genomic-restore-study/data/public-restoration/interrupted-dl6fa050/.partial-l6kjcpty",
+        "error": "Injected interruption halfway through first payload",
+        "finished_at": "2026-11-29T03:00:42.401072+00:00"
+      },
+      "payload_bytes_written": 91646456,
+      "consumer_attempted": false,
+      "passed": true,
+      "artifacts_retained": false
+    },
+    {
+      "fault": "corrupt",
+      "manifest_sha256": "c9891d5db34f6bf80ec5ee7628de1bc14227cb910975b92a85d2161b42a78cab",
+      "delivery": {
+        "status": "FAILED",
+        "started_at": "2026-11-29T03:00:43.203335+00:00",
+        "manifest_sha256": "c9891d5db34f6bf80ec5ee7628de1bc14227cb910975b92a85d2161b42a78cab",
+        "staging_directory": "/Users/vbhilare/Projects/genomic-restore-study/data/public-restoration/corrupt-ynbomh1t/.partial-sanl2xnm",
+        "transfer_completed_at": "2026-11-29T03:00:43.745126+00:00",
+        "error": "Payload completeness or checksum validation failed: FAIL: dataset is not ready.\n  - Checksum mismatch: SRR2584863_1.fastq.gz\n",
+        "finished_at": "2026-11-29T03:00:44.516782+00:00"
+      },
+      "payload_bytes_written": 374383229,
+      "consumer_attempted": false,
+      "passed": true,
+      "artifacts_retained": false
+    }
+  ],
+  "git_commit": "5860199da1382264cae9c1e3bc31ef511781d813",
+  "git_status": "?? results/archive-status-059eca412904/\n?? results/archive-status-511409004efb/\n?? results/archive-status-de54c369f49d/\n?? results/balanced-877ua2cw/\n?? results/balanced-bujte8z_/\n?? results/balanced-ce4yfekz/\n",
+  "python": "3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "finished_at": "2026-11-29T03:00:44.529924+00:00"
+}
