@@ -21,10 +21,35 @@
   "monitoring_timeout_seconds": 86400,
   "planning_budget_usd": 10,
   "budget_is_enforced_cap": false,
-  "cost_estimate_reviewed": false,
+  "cost_estimate_reviewed": true,
   "execution_status": "planned_not_started",
   "completion_timing": "interval between last blocked and first online observation",
   "success": "shared verified delivery followed by paired-read consumption",
   "timeout_policy": "retain unresolved outcome; no automatic new trial",
-  "scope": "single live feasibility trial, not a strategy comparison"
+  "scope": "single live feasibility trial, not a strategy comparison",
+  "cost_review": {
+    "recorded_at": "2026-11-29T20:45:27.049706+00:00",
+    "region": "eastus2",
+    "currency": "USD",
+    "source": "https://prices.azure.com/api/retail/prices",
+    "archive_storage_per_gb_month": 0.002,
+    "standard_retrieval_per_gb": 0.02,
+    "archive_reads_per_10000": 5.0,
+    "archive_writes_per_10000": 0.1,
+    "hot_storage_per_gb_month": 0.0184,
+    "modeled_download_per_gb": 0.087,
+    "modeled_total_allowance_usd": 0.1,
+    "assumptions": [
+      "One cycle for two payloads totaling 374383229 bytes",
+      "Six archive storage months including early-deletion exposure",
+      "One complete download; no free-bandwidth allowance assumed",
+      "One month of subsequent Hot storage",
+      "Allowance for polling and transfer operations"
+    ],
+    "limitations": [
+      "Estimate, not measured charges or enforced spending cap",
+      "Excludes tax and unrelated account usage",
+      "Retries and continued retention can change actual charges"
+    ]
+  }
 }
