@@ -1,0 +1,29 @@
+{
+  "started_at": "2026-11-29T02:20:57.083291+00:00",
+  "status": "passed",
+  "accession": "SRR2584863",
+  "metadata_sha256": "6f3815188de3aaa04863787ee98af8ef74c9d55866d4719fde31c612a92d73b1",
+  "files": [
+    {
+      "mate": 1,
+      "filename": "SRR2584863_1.fastq.gz",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR258/003/SRR2584863/SRR2584863_1.fastq.gz",
+      "size_bytes": 183292913,
+      "ena_md5": "4a1529a4165970302d6d8cb50b6e7a43",
+      "sha256": "c2b69fdbe3423a8ab9fb185cb57cff574874e32deb3cebd3396a0deb3eb2dcf9",
+      "cache_reused": false
+    },
+    {
+      "mate": 2,
+      "filename": "SRR2584863_2.fastq.gz",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR258/003/SRR2584863/SRR2584863_2.fastq.gz",
+      "size_bytes": 191090316,
+      "ena_md5": "33492a66dcc95c3f8fc847b41d2c8ceb",
+      "sha256": "7217256c7205660533af8a8ba1ebc9f4e72b8c029d372f305e13933d5f4bd014",
+      "cache_reused": false
+    }
+  ],
+  "git_commit": "10303c5305de95e6b063881e18193284385e3f3b",
+  "manifest_sha256": "c9891d5db34f6bf80ec5ee7628de1bc14227cb910975b92a85d2161b42a78cab",
+  "finished_at": "2026-11-29T02:31:25.796073+00:00"
+}

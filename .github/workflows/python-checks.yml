@@ -63,6 +63,11 @@ jobs:
       - name: Test monitoring-to-delivery recovery integration
         run: python tests/check_recovery_comparison.py
 
+      - name: Test public acquisition and paired-read consumer
+        run: |
+          python tests/check_public_acquisition.py
+          python tests/check_fastq_reader.py
+
       - name: Run correctness checks and full pilot
         run: python src/run_full_pilot.py
 
