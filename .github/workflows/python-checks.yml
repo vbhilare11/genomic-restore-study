@@ -60,6 +60,9 @@ jobs:
       - name: Test delivery coordinator recovery
         run: python tests/check_delivery_recovery.py
 
+      - name: Test monitoring-to-delivery recovery integration
+        run: python tests/check_recovery_comparison.py
+
       - name: Run correctness checks and full pilot
         run: python src/run_full_pilot.py
 
