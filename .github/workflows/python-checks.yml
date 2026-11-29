@@ -68,6 +68,9 @@ jobs:
           python tests/check_public_acquisition.py
           python tests/check_fastq_reader.py
 
+      - name: Test public workload restoration offline
+        run: python tests/check_public_restoration.py
+
       - name: Run correctness checks and full pilot
         run: python src/run_full_pilot.py
 
